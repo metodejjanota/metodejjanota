@@ -1,0 +1,5 @@
+.DS_Store
+
+# Local agent settings and instructions
+/.claude/settings.local.json
+/CLAUDE.local.md
